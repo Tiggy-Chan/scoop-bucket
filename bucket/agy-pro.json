@@ -9,14 +9,18 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.0/agy-pro-windows-amd64.exe#/agy-pro.exe",
-      "hash": "3d233da14796c790ea054475961f2aa242bc193cf6f28b192d9f99d2a18a0335"
+      "hash": "02a00b8993da4d097bea8a15c1e7663693df5f3d2b4cb57aaaeb52e1921711af"
     },
     "arm64": {
       "url": "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.0/agy-pro-windows-arm64.exe#/agy-pro.exe",
-      "hash": "bc717714489acd659bfe5dcfb9a7eef4f8fcf3cde77f090529774eec5b45b451"
+      "hash": "ee5c7c42b136c19141b60ff4481dd73cacc4225e3781bae1627b9b61eea3750e"
     }
   },
   "bin": "agy-pro.exe",
+  "notes": [
+    "agy-pro requires Google's official Antigravity CLI (agy) installed locally.",
+    "Run 'agy-pro doctor' to verify your environment and 'agy-pro auth login' to add accounts."
+  ],
   "checkver": "github",
   "autoupdate": {
     "architecture": {
