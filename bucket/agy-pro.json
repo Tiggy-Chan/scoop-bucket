@@ -9,11 +9,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.0/agy-pro-windows-amd64.exe#/agy-pro.exe",
-      "hash": "02a00b8993da4d097bea8a15c1e7663693df5f3d2b4cb57aaaeb52e1921711af"
+      "hash": "fff33526028ac0f9ef3cad8967da14bcbd9fc542e22da09b366def254226805e"
     },
     "arm64": {
       "url": "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.0/agy-pro-windows-arm64.exe#/agy-pro.exe",
-      "hash": "ee5c7c42b136c19141b60ff4481dd73cacc4225e3781bae1627b9b61eea3750e"
+      "hash": "44f940d81d17d6decbca4d9b9a09e089a808d06453a0de494ce8ef599640c595"
     }
   },
   "bin": "agy-pro.exe",
