@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-interruption multi-account pool, seamless 429 hot-swap & live session monitor for Antigravity CLI (agy)",
   "homepage": "https://github.com/Tiggy-Chan/agy-pro",
   "license": {
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.0/agy-pro-windows-amd64.exe#/agy-pro.exe",
-      "hash": "fff33526028ac0f9ef3cad8967da14bcbd9fc542e22da09b366def254226805e"
+      "url": "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.1/agy-pro-windows-amd64.exe#/agy-pro.exe",
+      "hash": "3d5f621ba4c9d08853dab47e95eddca516a1dc6169dc3d50dced9087c3344739"
     },
     "arm64": {
-      "url": "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.0/agy-pro-windows-arm64.exe#/agy-pro.exe",
-      "hash": "44f940d81d17d6decbca4d9b9a09e089a808d06453a0de494ce8ef599640c595"
+      "url": "https://github.com/Tiggy-Chan/agy-pro/releases/download/v0.1.1/agy-pro-windows-arm64.exe#/agy-pro.exe",
+      "hash": "fb85c67fd27ac3b1f9cb007a879fa1020bbf7ca2c6d98a4ad42aa98499a1bb8c"
     }
   },
   "bin": "agy-pro.exe",
